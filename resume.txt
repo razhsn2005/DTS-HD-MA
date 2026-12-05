@@ -1,16 +1,1 @@
-PS D:\Temp\DTS_HD> codex resume 01a1daf7-25f7-78e2-9ed3-4f754bd8745c
-Disconnected from this task. Any running work continues.
-To reconnect, run:
-  codex resume 01a1daf7-25f7-78e2-9ed3-4f754bd8745c
-Stop the current turn: run codex agents, select this task, and press x.
-PS D:\Temp\DTS_HD>
-
-
-PS D:\Temp\DTS_HD> codex resume 01a1daf7-25f7-78e2-9ed3-4f754bd8745c
-Disconnected from this task. Any running work continues.
-To reconnect, run:
-  codex resume 01a1daf7-25f7-78e2-9ed3-4f754bd8745c
-Stop the current turn: run codex agents, select this task, and press x.
-Token usage so far: total=951,299 input=844,305 (+ 13,112,960 cached) output=106,994 (reasoning 19,252)
-PS D:\Temp\DTS_HD>
 
