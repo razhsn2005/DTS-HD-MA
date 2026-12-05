@@ -35,6 +35,10 @@ ffmpeg -v error -xerror -i output.mka -c:a pcm_s24le restored.wav
 
 The Core rates are ~768kb/s for half-rate and ~1.5Mb/s for full-rate.
 
-## Note
+## P.S.
 
 Use `dtshdmaenc --gapless -i input.wav -o output.mka` to output .mka (Matroska audio) files.
+
+## P.P.S
+
+DTS:X is not supported as of now.
