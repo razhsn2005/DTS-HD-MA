@@ -1,0 +1,63 @@
+
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Other artifacts
+dist/*
+docs/*
+examples/*
+DTSENC/*
+tests/*
+
+
+# Research and local tooling
+.research/
+.research_tools/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Compiled binaries
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.user
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+.DS_Store
+Thumbs.db
+*.wav
+*.exe
+*.dts
+*.dtshd
+*.pdf
+
+# Personal files
+resume.txt
+*.pdf
